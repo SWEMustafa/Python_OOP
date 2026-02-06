@@ -1,4 +1,6 @@
 class Person:
+    name = ''
+    address = ''
     def __init__(self,name:str,address:str):
         self._name = name
         self._address = address
@@ -9,7 +11,7 @@ class Person:
     def setAddress(self,address)->str:
         self._address = address
     def toString(self):
-        return f"{self._name,self._address}"
+        pass
 
 person = Person("bob","Delaware")
 print(person.toString())
